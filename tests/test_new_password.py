@@ -8,6 +8,11 @@ def test_password_characters():
     for char in password:
         assert char in valid_characters
 
+def test_password_length():
+    """Тест, что длина пароля соответствует заданной"""
+    length = 16
+    password = generate_password(length)
+    assert len(password) == length
 
 """
 Допиши еще один тест из предложенных. Или придумай свой.
